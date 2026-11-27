@@ -7,7 +7,7 @@ This repository is a lab assignment that demonstrates Git and GitHub workflows:
 branching, committing, pushing, pulling, merging, and resolving an intentional merge conflict.
 
 ## Supported operations
-Addition, subtraction, multiplication, division and power (**).
+Addition, subtraction, multiplication, division, power (**) and modulo (%).
 
 ## Run
 ```
