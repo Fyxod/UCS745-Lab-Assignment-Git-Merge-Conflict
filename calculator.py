@@ -14,6 +14,8 @@ def calculate(a, b, op):
         if b == 0:
             raise ValueError("Cannot divide by zero")
         return a / b
+    elif op == "**":
+        return a ** b
     else:
         raise ValueError(f"Unsupported operator: {op}")
 
