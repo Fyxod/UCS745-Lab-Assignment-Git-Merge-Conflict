@@ -13,3 +13,11 @@ Addition, subtraction, multiplication, division, power (**) and modulo (%).
 ```
 python3 calculator.py
 ```
+
+## Example
+```
+Enter first number: 17
+Enter operator: %
+Enter second number: 5
+Result: 2.0
+```
